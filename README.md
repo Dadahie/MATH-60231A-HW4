@@ -46,4 +46,4 @@
 
 ## External resources
 
-We used Claude (Opus 5.5, Anthropic), an AI assistant, between 26 and 29 November 2026 to help write and test the Python code for Problem 2, to draft and edit the interpretation in the Problem 2 write-up. 
+We used Claude (Opus 5.5, Anthropic), an AI assistant, between 26 and 29 November 2026 to help write and test the Python code the 3 problem, to draft and edit the interpretation in the Problem 2 write-up. 
